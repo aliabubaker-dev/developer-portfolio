@@ -13,7 +13,7 @@ C#, .NET, ASP.NET Core, SQL Server, JavaScript, TypeScript, Node.js, Python
 - [Real-time Auction Demo](https://github.com/aliabubaker-dev/real-time-auction-system) - Express and Socket.IO application with auctioneer and bidder views and live bid updates.
 - [Northwind MVC API Identity](https://github.com/aliabubaker-dev/northwind-mvc-api-identity) - .NET MVC and Web API project demonstrating Identity, API integration, and role-based access.
 - [CCHS Smoking Analysis](https://github.com/aliabubaker-dev/CCHS-Smoking-Analysis-Confidence-Intervals) - Python analysis and visualization of cigarette use by age, sex, and stress level.
-- [Discord Pokémon Bot](https://github.com/aliabubaker-dev/Discord-Bot-with-NodeJS) - JavaScript Discord bot with slash commands for Pokémon lookups and comparisons.
+- [Discord Pokemon Bot](https://github.com/aliabubaker-dev/Discord-Bot-with-NodeJS) - JavaScript Discord bot with slash commands for Pokémon lookups and comparisons.
 
 ## Background
 
